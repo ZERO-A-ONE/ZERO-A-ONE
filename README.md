@@ -16,12 +16,6 @@
 
 🏢 Huawei Technologies Co.,Ltd. - Huawei Cloud (2021): Cloud Computing Development Engineer 
 
-## Blog
-
-📕 360 Blog (Stop updating) : [360 anquanke](https://www.anquanke.com/member.html?memberId=143126)
-
-📕 CSDN Blog : [CSDN](https://blog.csdn.net/kelxLZ?spm=1000.2115.3001.5343)
-
 ## Organization
 
 ⚔️ Member of ROIS (2018~Now): [::ROIS::](https://rois.team/)
