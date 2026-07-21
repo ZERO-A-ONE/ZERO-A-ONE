@@ -10,7 +10,7 @@
 
 ## Work
 
-🏢 Xiaohongshu(RedNote) Inc. - Intelligence and Offensive Defense Lab (2024~Now): Mobile Security Development Engineer
+🏢 Xiaohongshu(rednote) Inc. - Intelligence and Offensive Defense Lab (2024~Now): Mobile Security Development Engineer
 
 🏢 Alibaba Cloud Intelligence - Chaitin Tech (2022~2024): Security Research Engineer
 
