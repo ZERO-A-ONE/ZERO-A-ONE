@@ -18,6 +18,8 @@
 
 ## Organization
 
+⚔️ Member of NKSSecLab (2012~Now)
+
 ⚔️ Member of ROIS (2018~Now): [::ROIS::](https://rois.team/)
 
 ## Publications
