@@ -24,7 +24,7 @@
 
 ## Publications
 
-[JoS 2026] "AIntel-Agent: A Threat Intelligence-Driven Multi-Agent Android Anti-Runtime Analysis Method", Xinpeng Yan, Xiangyu Zhang, Lingling Fan, Yucheng Su, Sen Chen, Zheli Liu, and Xiaochun Cao, In Journal of Software (JoS), 2026. （CCF T1）
+[JoS 2026] "Threat-intelligence-driven Multi-agent Android Anti-runtime Analysis Method", Xinpeng Yan, Xiangyu Zhang, Lingling Fan, Yucheng Su, Sen Chen, Zheli Liu, and Xiaochun Cao, In Journal of Software (JoS), 2026. （CCF T1）
 
 [ASE 2025] "GlassWing: A Tailored Static Analysis Approach for Flutter Android Apps", Xiangyu Zhang, Yucheng Su, Lingling Fan*, Miaoying Cai, and Sen Chen, In Proceedings of the 40th IEEE/ACM International Conference on Automated Software Engineering (ASE 2025), 2025. （CCF A）
 
