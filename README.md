@@ -4,6 +4,8 @@
 
 🧑‍💻 Security Researcher | Developer | CTF Player (PWN&RE&MISC)
 
+🕶️ “很惭愧，就做了一点微小的工作”
+
 ## Education
 
 🎓 Undergraduate - Fuzhou University [Project 211] (2018~2022): School of Computer and Big Data - Information Security 
