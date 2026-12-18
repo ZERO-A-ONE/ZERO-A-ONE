@@ -22,7 +22,7 @@
 
 ⚔️ Member of NKSSecLab (2022~Now)
 
-⚔️ Member of ROIS (2018~Now): [::ROIS::](https://rois.team/)
+⚔️ Member of ROIS (2018~Now)
 
 ## Publications
 
